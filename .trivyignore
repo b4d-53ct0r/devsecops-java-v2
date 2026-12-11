@@ -1,0 +1,3 @@
+# spring-webmvc CVEs - fix only available in Spring Framework 7.x (Spring Boot 4.x)
+CVE-2026-47884
+CVE-2026-47890
